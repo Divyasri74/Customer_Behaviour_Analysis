@@ -196,4 +196,4 @@ This project is licensed under the **[GNU General Public License v3.0](https://w
 
 ## Author
 
-**Divyasri74** · [GitHub profile]() · [Repository]()
+**Divyasri74** · [GitHub profile]() · [Repository](https://github.com/Divyasri74/Customer_Behaviour_Analysis.git)
