@@ -196,4 +196,4 @@ This project is licensed under the **[GNU General Public License v3.0](https://w
 
 ## Author
 
-**varshu-2704** · [GitHub profile](https://github.com/varshu-2704) · [Repository](https://github.com/varshu-2704/Customer_behaviour_analysis)
+**Divyasri74** · [GitHub profile](https://github.com/varshu-2704) · [Repository](https://github.com/varshu-2704/Customer_behaviour_analysis)
